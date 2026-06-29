@@ -1,0 +1,246 @@
+/* =====================
+   BASIC STYLE
+===================== */
+
+body.back {
+
+    background:white;
+
+    color:black;
+
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
+
+
+.all {
+
+    width:90%;
+
+    max-width:800px;
+
+    margin:auto;
+
+    padding:20px;
+
+}
+
+
+
+h1,h2,h3,h4,p {
+
+    color:black;
+
+}
+
+
+
+
+/* =====================
+   BUTTONS
+===================== */
+
+
+.buttons {
+
+    display:flex;
+
+    gap:5px;
+
+    margin-bottom:10px;
+
+}
+
+
+button {
+
+    cursor:pointer;
+
+    border:1px solid black;
+
+    background:white;
+
+    color:black;
+
+}
+
+
+button:hover {
+
+    background:#eee;
+
+}
+
+
+
+
+/* =====================
+   MONEY
+===================== */
+
+
+#moneyCounter {
+
+    border:1px solid black;
+
+    padding:10px;
+
+}
+
+
+
+
+/* =====================
+   CASINO
+===================== */
+
+
+#casino {
+
+    border:1px solid black;
+
+    padding:15px;
+
+    margin-top:15px;
+
+    background:#fafafa;
+
+}
+
+
+
+
+/* =====================
+   EXCEL STYLE SLOT
+===================== */
+
+
+#slots {
+
+    border-collapse:collapse;
+
+    text-align:center;
+
+    font-size:25px;
+
+}
+
+
+#slots td {
+
+    width:70px;
+
+    height:60px;
+
+    border:1px solid black;
+
+    background:white;
+
+}
+
+
+
+#slots td:hover {
+
+    background:#eee;
+
+}
+
+
+
+
+/* slot table */
+
+table {
+
+    border-collapse:collapse;
+
+}
+
+
+th {
+
+    background:#ddd;
+
+    border:1px solid black;
+
+}
+
+
+
+
+/* =====================
+   INPUT
+===================== */
+
+
+input {
+
+    border:1px solid black;
+
+    padding:8px;
+
+    background:white;
+
+    color:black;
+
+}
+
+
+
+/* =====================
+   CHEAT BOX
+===================== */
+
+
+#cheatBox {
+
+    border:1px solid black;
+
+    padding:10px;
+
+    margin-top:15px;
+
+}
+
+
+#cheatWarning {
+
+    color:#444;
+
+}
+
+
+#warningList {
+
+    color:#555;
+
+}
+
+
+
+/* =====================
+   RESULT
+===================== */
+
+
+#result {
+
+    font-weight:bold;
+
+}
+
+
+
+
+/* =====================
+   HIDDEN
+===================== */
+
+
+.hidden {
+
+    display:none;
+
+}

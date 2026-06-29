@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contact Me</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<div class="contact-page">
+
+```
+<h1 id="contactTitle">
+    Contact Me
+</h1>
+
+<label id="reasonTitle">
+    Reason for contacting
+</label>
+
+<select id="reasonSelect">
+
+    <option id="reason1">
+        Website feedback
+    </option>
+
+    <option id="reason2">
+        Project idea
+    </option>
+
+    <option id="reason3">
+        Bug report
+    </option>
+
+    <option id="reason4">
+        Other
+    </option>
+
+</select>
+
+<input
+id="nameInput"
+placeholder="Name">
+
+<input
+id="emailInput"
+placeholder="Email">
+
+<textarea
+id="messageInput"
+placeholder="Message"></textarea>
+
+<button id="submitBtn">
+    Submit
+</button>
+
+<p id="statusText"></p>
+
+<button class="back-btn" onclick="goBack()">
+    Back To Portfolio
+</button>
+```
+
+</div>
+
+<script>
+
+if (!localStorage.getItem("language")) {
+    localStorage.setItem("language", "english");
+}
+
+let spanish = localStorage.getItem("language") === "spanish";
+
+function goBack() {
+    window.location.href = "index.html";
+}
+
+function updateLanguage() {
+
+    const title = document.getElementById("contactTitle");
+    const reason = document.getElementById("reasonTitle");
+
+    const name = document.getElementById("nameInput");
+    const email = document.getElementById("emailInput");
+    const message = document.getElementById("messageInput");
+
+    const submit = document.getElementById("submitBtn");
+    const back = document.querySelector(".back-btn");
+
+    const r1 = document.getElementById("reason1");
+    const r2 = document.getElementById("reason2");
+    const r3 = document.getElementById("reason3");
+    const r4 = document.getElementById("reason4");
+
+    if (spanish) {
+
+        title.textContent = "Contáctame";
+        reason.textContent = "Razón del contacto";
+
+        name.placeholder = "Nombre";
+        email.placeholder = "Correo electrónico";
+        message.placeholder = "Mensaje";
+
+        submit.textContent = "Enviar";
+        back.textContent = "Volver al portafolio";
+
+        r1.textContent = "Opinión del sitio web";
+        r2.textContent = "Idea de proyecto";
+        r3.textContent = "Reporte de error";
+        r4.textContent = "Otro";
+
+    } else {
+
+        title.textContent = "Contact Me";
+        reason.textContent = "Reason for contacting";
+
+        name.placeholder = "Name";
+        email.placeholder = "Email";
+        message.placeholder = "Message";
+
+        submit.textContent = "Submit";
+        back.textContent = "Back To Portfolio";
+
+        r1.textContent = "Website feedback";
+        r2.textContent = "Project idea";
+        r3.textContent = "Bug report";
+        r4.textContent = "Other";
+    }
+}
+
+updateLanguage();
+
+document.getElementById("submitBtn").onclick = () => {
+
+    const status = document.getElementById("statusText");
+
+    if (spanish) {
+
+        status.innerHTML =
+        "Este correo no ha sido enviado.<br><br>Por favor envíame un correo a:<br><br><b>n411chen@outlook.com</b>";
+
+    } else {
+
+        status.innerHTML =
+        "This email has not been sent.<br><br>Please email me at:<br><br><b>n411chen@outlook.com</b>";
+    }
+};
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Money</title>
+
+<script src="money.js" defer></script>
+
+<link rel="stylesheet" href="money.css">
+
+<link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
+
+</head>
+
+
+<body class="back">
+
+
+<button id="resetButton">
+    Reset
+</button>
+
+
+
+<div class="all">
+
+
+<div class="buttons">
+
+<button id="moneyButton" class="p-3">
+    Money
+</button>
+
+
+<button id="workButton" class="p-3">
+    Work
+</button>
+
+
+<button id="casinoButton" class="p-3">
+    Casino
+</button>
+
+</div>
+
+
+
+<h4 id="moneyCounter">
+    Money: $0
+</h4>
+
+
+<p id="jail"></p>
+
+
+
+
+
+<!-- =====================
+     CASINO CHANGED ONLY
+===================== -->
+
+
+<div id="casino" class="hidden">
+
+
+<h2>
+    Slot Machine
+</h2>
+
+
+
+<table border="1" cellpadding="15">
+
+
+<tr>
+
+<th colspan="3">
+    SLOT MACHINE
+</th>
+
+</tr>
+
+
+
+<tr id="slots">
+
+
+<td>
+    ?
+</td>
+
+
+<td>
+    ?
+</td>
+
+
+<td>
+    ?
+</td>
+
+
+</tr>
+
+
+</table>
+
+
+
+<br>
+
+
+
+<input
+
+id="bet"
+
+type="number"
+
+placeholder="Bet Amount">
+
+
+
+<button id="allButton" class="p-3">
+
+ALL IN
+
+</button>
+
+
+
+<button id="spinButton" class="p-3">
+
+Spin
+
+</button>
+
+
+
+<br>
+<br>
+
+
+
+
+<table border="1" cellpadding="8">
+
+
+<tr>
+
+<th>
+    Result
+</th>
+
+
+<th>
+    Value
+</th>
+
+
+</tr>
+
+
+
+<tr>
+
+<td>
+    Wins
+</td>
+
+
+<td>
+    0
+</td>
+
+
+</tr>
+
+
+
+
+<tr>
+
+<td>
+    Losses
+</td>
+
+
+<td>
+    0
+</td>
+
+
+</tr>
+
+
+</table>
+
+
+
+
+
+
+
+<div id="cheatBox">
+
+
+<h3>
+    Cheat Mode
+</h3>
+
+
+
+<label class="switch">
+
+
+<input 
+type="checkbox" 
+id="cheatToggle">
+
+
+<span class="slider"></span>
+
+
+</label>
+
+
+
+<span id="cheatLabel">
+
+Cheat OFF
+
+</span>
+
+
+
+
+
+<p id="cheatWarning">
+
+
+⚠️ <strong>Warning:</strong>
+
+
+<br><br>
+
+
+With cheat mode its easier to win
+
+
+<br><br>
+
+
+However, every spin has a <strong>20% chance</strong> of getting arrested
+
+
+<br><br>
+
+
+If you're caught cheating:
+
+</p>
+
+
+
+
+<ul id="warningList">
+
+
+<li>
+You are arrested.
+</li>
+
+
+<li>
+You cannot earn money.
+</li>
+
+
+<li>
+You cannot work.
+</li>
+
+
+<li>
+You cannot gamble.
+</li>
+
+
+<li>
+You cannot reset the game.
+</li>
+
+
+<li>
+The punishment lasts <strong>1 minute</strong>.
+</li>
+
+
+</ul>
+
+
+
+</div>
+
+
+
+
+<p id="result"></p>
+
+
+
+<p id="stats">
+
+Wins: 0 Losses: 0
+
+</p>
+
+
+
+</div>
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+<script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+
+
+</html>

@@ -1,0 +1,375 @@
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+
+
+body{
+
+    min-height:100vh;
+
+    background:#000;
+
+    color:#fff;
+
+    font-family:"Orbitron",sans-serif;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+
+
+
+
+.game{
+
+    width:min(900px,90%);
+
+    text-align:center;
+
+}
+
+
+
+
+
+.game h1{
+
+    font-size:clamp(2.5rem,6vw,5rem);
+
+    margin-bottom:40px;
+
+    font-weight:700;
+
+}
+
+
+
+
+
+.game-box{
+
+    background:#0a0a0a;
+
+    border:1px solid white;
+
+    border-radius:25px;
+
+    padding:50px;
+
+    min-height:450px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+
+
+
+
+
+/* STICKMAN */
+
+.stickman{
+
+    width:120px;
+
+    height:150px;
+
+    position:relative;
+
+    margin-bottom:30px;
+
+}
+
+
+
+
+.head{
+
+    width:55px;
+
+    height:55px;
+
+    border:4px solid white;
+
+    border-radius:50%;
+
+    position:absolute;
+
+    top:0;
+
+    left:32px;
+
+}
+
+
+
+.body{
+
+    width:4px;
+
+    height:50px;
+
+    background:white;
+
+    position:absolute;
+
+    top:55px;
+
+    left:58px;
+
+}
+
+
+
+
+.arm-left,
+.arm-right,
+.leg-left,
+.leg-right{
+
+    height:4px;
+
+    background:white;
+
+    position:absolute;
+
+    transform-origin:left;
+
+}
+
+
+
+
+.arm-left{
+
+    width:40px;
+
+    top:75px;
+
+    left:20px;
+
+    transform:rotate(25deg);
+
+}
+
+
+
+
+.arm-right{
+
+    width:40px;
+
+    top:75px;
+
+    left:58px;
+
+    transform:rotate(-25deg);
+
+}
+
+
+
+
+.leg-left{
+
+    width:45px;
+
+    top:110px;
+
+    left:58px;
+
+    transform:rotate(120deg);
+
+}
+
+
+
+
+.leg-right{
+
+    width:45px;
+
+    top:110px;
+
+    left:58px;
+
+    transform:rotate(60deg);
+
+}
+
+
+
+
+
+
+#textBox{
+
+    font-size:1.3rem;
+
+    line-height:2;
+
+    min-height:220px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    margin-bottom:50px;
+
+}
+
+
+
+
+
+
+#choices{
+
+    display:flex;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+}
+
+
+
+
+
+
+#choices button{
+
+    background:white;
+
+    color:black;
+
+    border:none;
+
+    padding:15px 35px;
+
+    border-radius:30px;
+
+    cursor:pointer;
+
+    font-family:"Orbitron";
+
+    transition:.2s;
+
+}
+
+
+
+
+
+#choices button:hover{
+
+    background:#ccc;
+
+    transform:scale(1.05);
+
+}
+
+
+
+
+
+
+.status{
+
+    margin-top:25px;
+
+    color:#777;
+
+}
+
+
+
+#status{
+
+    color:white;
+
+}
+
+
+
+
+
+
+.back{
+
+    margin-top:35px;
+
+    padding:15px 40px;
+
+    background:black;
+
+    color:white;
+
+    border:1px solid white;
+
+    border-radius:30px;
+
+    cursor:pointer;
+
+    font-family:"Orbitron";
+
+}
+
+
+
+
+
+.back:hover{
+
+    background:white;
+
+    color:black;
+
+}
+
+
+
+
+
+
+
+@media(max-width:700px){
+
+
+.game-box{
+
+    padding:25px;
+
+}
+
+
+#textBox{
+
+    font-size:1rem;
+
+}
+
+
+}

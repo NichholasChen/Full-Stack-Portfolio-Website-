@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Nicholas Chen</title>
+
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;800&display=swap" rel="stylesheet">
+
+
+<link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet">
+
+
+<link rel="stylesheet" href="styles.css">
+
+
+</head>
+
+
+<body>
+
+
+
+<!-- =====================
+ INTRO
+===================== -->
+
+
+<div id="intro" class="intro-screen">
+
+
+    <div class="intro-content">
+
+
+        <h1 id="typingText"></h1>
+
+
+        <div id="enterArrow" class="enter-arrow">
+
+
+            <div>↓</div>
+
+            <p>Press to Enter</p>
+
+
+        </div>
+
+
+
+        <button id="skipBtn" class="skip-btn">
+
+            Skip Intro
+
+        </button>
+
+
+    </div>
+
+
+
+    <div id="map"></div>
+
+
+</div>
+
+
+
+
+
+
+<!-- =====================
+ WEBSITE
+===================== -->
+
+
+<div id="website" class="website">
+
+
+
+<main class="content">
+
+
+
+
+
+<!-- HERO -->
+
+
+<section class="whole-div">
+
+
+
+<div class="name-div">
+
+
+
+<h1 class="name">
+
+Nicholas Chen
+
+</h1>
+
+
+
+
+<h2 class="text">
+
+
+Hi, I'm Nicholas Chen, a 13-year-old developer.
+
+Welcome to my portfolio website.
+
+
+<br><br>
+
+
+I enjoy creating websites with HTML, CSS, and JavaScript.
+
+
+</h2>
+
+
+
+
+
+<button id="toggleBtn" class="toggle-btn">
+
+Show Details
+
+</button>
+
+
+
+
+
+<div id="details" class="details">
+
+
+<ul>
+
+
+<li>
+Location: Hong Kong
+</li>
+
+
+<li>
+Age: 13
+</li>
+
+
+<li>
+Skills: HTML CSS JavaScript
+</li>
+
+
+<li>
+Interest: Web Development
+</li>
+
+
+</ul>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+<div class="img-div">
+
+
+<img src="images/picture_yourself.png">
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+<!-- HOBBIES -->
+
+
+<section class="hobbies-section">
+
+
+
+<h1 class="hobbies-title">
+
+My Hobbies
+
+</h1>
+
+
+
+
+
+<div class="hobbies-container">
+
+
+
+
+
+<div class="hobby-card">
+
+
+<a href="https://ussquash.org/" target="_blank">
+
+
+<img src="images/squash.png">
+
+
+</a>
+
+
+
+<h3>
+Squash
+</h3>
+
+
+
+<p>
+
+I enjoy playing squash because it keeps me active,
+improves my reflexes, and is fun.
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="hobby-card">
+
+
+<a href="https://chess.com" target="_blank">
+
+
+<img src="images/chess.avif">
+
+
+</a>
+
+
+
+<h3>
+
+Chess
+
+</h3>
+
+
+
+<p>
+
+Chess helps me improve my strategy,
+focus, and problem-solving skills.
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="hobby-card">
+
+
+<a href="https://code.visualstudio.com/" target="_blank">
+
+
+<img src="images/coding.avif">
+
+
+</a>
+
+
+
+<h3>
+
+Coding
+
+</h3>
+
+
+
+<p>
+
+Coding lets me build websites,
+create projects, and learn technology.
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+</div>
+
+
+
+</section>
+
+<!-- =====================
+CODING JOURNEY
+===================== -->
+
+<section class="journey-section">
+
+
+<h1 class="journey-title">
+My Coding Journey
+</h1>
+
+
+
+<div class="journey-line">
+
+
+
+<div class="journey-card">
+
+<h2>2023</h2>
+
+<h3>Started Coding</h3>
+
+<p>
+Started learning HTML and CSS.
+Built my first simple webpages. Found it very fun!
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="journey-card">
+
+<h2>2025</h2>
+
+<h3>JavaScript</h3>
+
+<p>
+Learned the basic of javascript, found it very useful to pair with html css!
+</p>
+
+</div>
+
+
+
+
+
+<div class="journey-card">
+
+<h2>2025</h2>
+
+<h3>First Projects</h3>
+
+<p>
+Started making small projects, most were small and bad
+</p>
+
+</div>
+
+
+
+
+
+<div class="journey-card">
+
+<h2>2026</h2>
+
+<h3>Portfolio Website</h3>
+
+<p>
+Built my own portfolio, wanting to showcase the work I made 
+</p>
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+<!-- =====================
+PROJECT SHOWCASE
+===================== -->
+
+
+<section class="project-section">
+
+
+
+<h1 class="project-title">
+My Project
+</h1>
+
+
+
+
+<div class="project-showcase">
+
+
+
+
+
+<div class="project-info">
+
+
+
+<h2>
+The Online Therapist
+</h2>
+
+
+
+<p>
+
+I made this game with HTML, CSS AND JAVASCRIPT. The reason why I built this is because I wanted to practice using html, css and javascript in an actual website!
+
+</p>
+
+
+
+
+<ul>
+
+<li>
+Question system
+</li>
+
+<li>
+Stickman as your therapist
+</li>
+
+<li>
+Cool User Interface
+</li>
+
+</ul>
+
+<div class="project-stats">
+
+
+<div class="stat">
+
+<p>
+Difficulty
+</p>
+
+<div class="bar">
+
+<div class="fill difficulty"></div>
+
+</div>
+
+<span>
+7/10
+</span>
+
+</div>
+
+
+
+
+
+<div class="stat">
+
+<p>
+Time Taken
+</p>
+
+<div class="bar">
+
+<div class="fill time"></div>
+
+</div>
+
+<span>
+8/10
+</span>
+
+</div>
+
+
+
+
+
+<div class="stat">
+
+<p>
+Enjoyment
+</p>
+
+<div class="bar">
+
+<div class="fill enjoyment"></div>
+
+</div>
+
+<span>
+10/10
+</span>
+
+</div>
+
+
+
+</div>
+
+
+
+
+<a href="therapist.html">
+
+
+<button class="project-btn">
+
+Open Project
+
+</button>
+
+
+</a>
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="project-image">
+
+
+
+<img src="images/therapist.png">
+
+
+
+</div>
+
+
+
+
+
+
+
+</div>
+
+
+
+</section>
+
+<!-- =====================
+PROJECT SHOWCASE 2
+===================== -->
+
+<section class="project-section">
+
+    <h1 class="project-title">
+            Project Num 2
+    </h1>
+
+    <div class="project-showcase">
+
+        <div class="project-info">
+
+            <h2>
+                Make money game
+            </h2>
+
+            <p>
+                This was the first time I learned about bootstrap! for this project I just tried bootstrap out, it helped a lot as it was very useful
+            </p>
+
+            <ul>
+                <li>Built with Bootstrap</li>
+                <li>Cool Layout</li>
+                <li>Fun and engagin</li>
+            </ul>
+
+            <div class="project-stats">
+
+                <div class="stat">
+                    <p>Difficulty</p>
+                    <div class="bar">
+                        <div class="fill" style="width:60%;"></div>
+                    </div>
+                    <span>6/10</span>
+                </div>
+
+                <div class="stat">
+                    <p>Time Taken</p>
+                    <div class="bar">
+                        <div class="fill" style="width:50%;"></div>
+                    </div>
+                    <span>5/10</span>
+                </div>
+
+                <div class="stat">
+                    <p>Enjoyment</p>
+                    <div class="bar">
+                        <div class="fill" style="width:90%;"></div>
+                    </div>
+                    <span>9/10</span>
+                </div>
+
+            </div>
+
+            <a href="money.html">
+                <button class="project-btn">
+                    Open Project
+                </button>
+            </a>
+
+        </div>
+
+        <div class="project-image">
+            <img src="images/money.png" alt="Money Tracker">
+        </div>
+
+    </div>
+
+</section>
+
+
+</main>
+
+
+
+</div>
+
+
+
+
+
+
+
+<!-- =====================
+ BUTTONS
+===================== -->
+
+
+<button id="languageBtn" class="language-btn">
+
+Español
+
+</button>
+
+
+
+
+
+<button id="contactBtn" class="contact-btn">
+
+Contact Me
+
+</button>
+
+
+
+
+
+<button id="terminalBtn" class="terminal-btn">
+
+Terminal
+
+</button>
+
+
+
+
+
+
+
+
+<!-- =====================
+ TERMINAL POPUP
+===================== -->
+
+
+<div id="terminalPopup" class="terminal-popup">
+
+
+
+
+
+<div class="terminal-container">
+
+
+
+
+
+<div class="terminal">
+
+
+
+<div class="terminal-header">
+
+Nicholas Terminal v1.0
+
+</div>
+
+
+
+
+
+<div id="terminalOutput" class="terminal-output">
+
+
+
+<div class="terminal-line">
+
+Welcome to Nicholas Terminal.
+
+</div>
+
+
+
+
+<div class="terminal-line">
+
+Type commands and press Enter.
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+<div class="terminal-input-container">
+
+
+
+<span class="prompt">
+
+>
+
+</span>
+
+
+
+
+<input id="terminalInput" class="terminal-input">
+
+
+
+</div>
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<a href="documentation.html" target="_blank">
+
+
+<button class="docs-btn">
+
+Learn Documentation
+
+</button>
+
+
+</a>
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+
+
+<script src="script.js"></script>
+
+
+
+
+</body>
+
+</html>
