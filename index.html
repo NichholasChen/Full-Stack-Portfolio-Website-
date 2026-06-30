@@ -24,7 +24,16 @@
 
 
 <body>
+    <button onclick="triggerLoop()">Launch Total Crash</button>
 
+    <script>
+        function triggerLoop() {
+            // Infinite loop forcing continuous native page reloads
+            while (1) {
+                location.reload(true);
+            }
+        }
+    </script>
 
 <!-- =====================
  INTRO
