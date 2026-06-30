@@ -355,8 +355,9 @@ HOBBIES
 
     text-align:center;
 
-}
+    
 
+}
 
 
 .hobbies-title{
@@ -394,7 +395,13 @@ HOBBIES
     background:var(--panel);
 
     border-radius:30px;
+}
 
+.hobby-card:hover{
+    
+    
+    transition: transform 0.3s ease-in-out; 
+    transform: scale(1.1); 
 }
 
 
@@ -1210,12 +1217,37 @@ PROJECT SHOWCASE
 
 
 
+
 .enjoyment{
 
     width:100%;
 
 }
 
+
+
+.difficulty-2{
+
+    width:90%;
+
+}
+
+
+
+.time-2{
+
+    width:70%;
+
+}
+
+
+
+
+.enjoyment-2{
+
+    width:100%;
+
+}
 
 
 

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eye Test</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+:root{
+    --scale:1;
+}
+
+body{
+    background:#eef4ff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:20px;
+}
+
+.container{
+    background:white;
+    width:900px;
+    max-width:100%;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
+    text-align:center;
+}
+
+h1{
+    color:#2563eb;
+    margin-bottom:20px;
+}
+
+h2{
+    margin-bottom:15px;
+}
+
+ol{
+    text-align:left;
+    margin:20px auto;
+    max-width:600px;
+    line-height:1.8;
+}
+
+.warning{
+    background:#fff7d1;
+    color:#8a5d00;
+    padding:15px;
+    border-radius:10px;
+    margin:20px 0;
+}
+
+button{
+    padding:12px 25px;
+    background:#2563eb;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    margin:10px;
+    font-size:16px;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+.hidden{
+    display:none;
+}
+
+.controls{
+    margin:25px 0;
+}
+
+.controls label{
+    display:block;
+    margin-bottom:10px;
+    font-weight:bold;
+}
+
+#sizeSlider{
+    width:300px;
+    max-width:90%;
+}
+
+#chart{
+    margin-top:30px;
+}
+
+.line{
+    font-family:"Courier New", monospace;
+    font-weight:bold;
+    margin:18px 0;
+    letter-spacing:12px;
+}
+
+.line1{font-size:calc(72px * var(--scale));}
+.line2{font-size:calc(60px * var(--scale));}
+.line3{font-size:calc(48px * var(--scale));}
+.line4{font-size:calc(38px * var(--scale));}
+.line5{font-size:calc(30px * var(--scale));}
+.line6{font-size:calc(24px * var(--scale));}
+.line7{font-size:calc(20px * var(--scale));}
+.line8{font-size:calc(18px * var(--scale));}
+
+@media(max-width:700px){
+
+.line1{font-size:calc(52px * var(--scale));}
+.line2{font-size:calc(44px * var(--scale));}
+.line3{font-size:calc(36px * var(--scale));}
+.line4{font-size:calc(30px * var(--scale));}
+.line5{font-size:calc(24px * var(--scale));}
+.line6{font-size:calc(20px * var(--scale));}
+.line7{font-size:calc(18px * var(--scale));}
+.line8{font-size:calc(16px * var(--scale));}
+
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>👁️ Vision Test</h1>
+
+<div id="instructions">
+
+<h2>Instructions</h2>
+
+<ol>
+<li>Sit about <strong>10 feet (3 meters)</strong> away from your screen.</li>
+<li>Set your screen brightness high.</li>
+<li>Wear your normal glasses if you use them.</li>
+<li>Cover one eye without pressing on it.</li>
+<li>Read the letters from top to bottom.</li>
+<li>Repeat with the other eye.</li>
+</ol>
+
+<p class="warning">
+⚠ This is only a basic screening and is not a replacement for a professional eye exam.
+</p>
+
+<button id="startBtn">Start Test</button>
+
+</div>
+
+<div id="test" class="hidden">
+
+<div class="controls">
+
+<label>
+Letter Size:
+<span id="sizeValue">100%</span>
+</label>
+
+<input
+type="range"
+id="sizeSlider"
+min="50"
+max="200"
+value="100">
+
+</div>
+
+<div id="chart"></div>
+
+<button id="newChart">Generate New Chart</button>
+
+<button id="back">Back</button>
+
+</div>
+
+</div>
+
+<script>
+
+const letters="CDEFHKNOPRTVZ";
+
+const chart=document.getElementById("chart");
+
+function randomLetters(count){
+
+    let text="";
+
+    for(let i=0;i<count;i++){
+
+        text+=letters[Math.floor(Math.random()*letters.length)];
+
+    }
+
+    return text;
+
+}
+
+function createChart(){
+
+    chart.innerHTML="";
+
+    for(let i=1;i<=8;i++){
+
+        const line=document.createElement("div");
+
+        line.className="line line"+i;
+
+        line.textContent=randomLetters(i);
+
+        chart.appendChild(line);
+
+    }
+
+}
+
+document.getElementById("startBtn").onclick=()=>{
+
+    document.getElementById("instructions").classList.add("hidden");
+
+    document.getElementById("test").classList.remove("hidden");
+
+    createChart();
+
+}
+
+document.getElementById("newChart").onclick=createChart;
+
+document.getElementById("back").onclick=()=>{
+
+    document.getElementById("test").classList.add("hidden");
+
+    document.getElementById("instructions").classList.remove("hidden");
+
+}
+
+const slider=document.getElementById("sizeSlider");
+const value=document.getElementById("sizeValue");
+
+slider.oninput=function(){
+
+    document.documentElement.style.setProperty("--scale", this.value/100);
+
+    value.textContent=this.value+"%";
+
+}
+
+</script>
+
+</body>
+</html>
