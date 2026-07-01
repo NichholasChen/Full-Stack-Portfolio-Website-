@@ -8,6 +8,7 @@
 		}
 	],
 	"settings": {
-		"liveServer.settings.multiRootWorkspaceName": "chen_fullstack"
+		"liveServer.settings.multiRootWorkspaceName": "chen_fullstack",
+		"liveServer.settings.port": 5501
 	}
 }
